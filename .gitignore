@@ -1,0 +1,14 @@
+# Ignore Mac system files
+.DS_Store
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore Virtual Environment (Huge folder, do not upload)
+venv/
+.env
+
+# Ignore Logs and Local Commands
+ghost.log
+ghost.cmd
